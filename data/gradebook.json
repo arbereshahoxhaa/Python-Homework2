@@ -1,1 +1,27 @@
-{"students": [{"id": 1, "name": "Arberesha"}, {"id": 1, "name": "Arberesha"}, {"id": 2, "name": "Elsa"}], "courses": [{"code": "CS101", "title": "Intro to CS"}, {"code": "CS101", "title": "Intro to CS"}], "enrollments": [{"student_id": 1, "course_code": "CS101", "grades": [90, 80]}, {"student_id": 4, "course_code": "CS101", "grades": [90, 80]}]}
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Arberesha"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS101",
+      "title": "Python Essentials 1"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_id": 1,
+      "course_code": "CS101"
+    }
+  ],
+  "grades": [
+    {
+      "student_id": 1,
+      "course_code": "CS101",
+      "grade": 95.0
+    }
+  ]
+}
