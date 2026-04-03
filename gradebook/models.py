@@ -1,12 +1,10 @@
-# gradebook/models.py
-
 class Student:
     def __init__(self, student_id, name):
-        # Validate student_id
+        # validate student id
         if not isinstance(student_id, int):
             raise ValueError("Student ID must be an integer.")
 
-        # Validate name
+        # validate name
         if not isinstance(name, str) or not name.strip():
             raise ValueError("Name must be a non-empty string.")
 
@@ -19,11 +17,11 @@ class Student:
 
 class Course:
     def __init__(self, code, title):
-        # Validate course code
+        # validate course code
         if not isinstance(code, str) or not code.strip():
             raise ValueError("Course code cannot be empty.")
 
-        # Validate course title
+        # validate course title
         if not isinstance(title, str) or not title.strip():
             raise ValueError("Course title cannot be empty.")
 
@@ -36,11 +34,11 @@ class Course:
 
 class Enrollment:
     def __init__(self, student_id, course_code, grades=None):
-        # Validate student_id
+        # validate student id
         if not isinstance(student_id, int):
             raise ValueError("Student ID must be an integer.")
 
-        # Validate course_code
+        # validate course code
         if not isinstance(course_code, str) or not course_code.strip():
             raise ValueError("Course code cannot be empty.")
 
@@ -48,7 +46,7 @@ class Enrollment:
         self.course_code = course_code
         self.grades = grades if grades is not None else []
 
-        # Validate initial grades
+        # validate initial grades
         for grade in self.grades:
             self._validate_grade(grade)
 
